@@ -6,7 +6,7 @@
 .footer-copy { max-width: 264px; }
 .footer .container {
   flex-wrap: wrap;
-  column-gap: 80px;
+  column-gap: 0;
   row-gap: 32px;
 }
 
@@ -80,7 +80,7 @@
 .footer .container {
   display: flex;
   align-items: flex-start;
-  gap: 32px 80px;
+  row-gap: 32px;
 }
 
 .footer-social-title {
@@ -93,5 +93,43 @@
 
 .footer .social-link:hover,
 .footer .social-link:focus {
+  background-color: #31d0aa;
+}
+
+.footer .container > :first-child {
+  margin-right: 120px;
+}
+
+.subscribe-form {
+  margin-left: auto;
+}
+
+.subscribe-title {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+.subscribe-fields input {
+  font-weight: 400;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.subscribe-fields input:focus {
+  border-color: #31d0aa;
+  outline-color: #31d0aa;
+}
+
+.subscribe-fields button {
+  min-width: 165px;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+}
+
+.subscribe-fields button:hover,
+.subscribe-fields button:focus {
   background-color: #31d0aa;
 }
