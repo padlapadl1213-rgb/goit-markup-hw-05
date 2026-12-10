@@ -307,7 +307,7 @@
         <button type="button" class="modal-close" aria-label="Close" data-close-modal>
           <svg width="8" height="8" aria-hidden="true"><use href="./images/icons.svg#close"></use></svg>
         </button>
-        <h2 id="modal-title" class="modal-title">Leave your contacts and we will call you back</h2>
+        <p id="modal-title" class="modal-title">Leave your contacts and we will call you back</p>
         <form class="contact-form" data-demo-form>
           <label for="contact-name">Name</label>
           <div class="modal-field">
@@ -332,9 +332,10 @@
               <span class="privacy-check">
                 <svg width="10" height="8" aria-hidden="true"><use href="./images/icons.svg#check"></use></svg>
               </span>
-              I accept the terms and conditions of the Privacy Policy
+              I accept the terms and conditions of the <a class="privacy-link" href="#privacy-policy">Privacy Policy</a>
             </label>
           </div>
+          <p id="privacy-policy" class="sr-only">The demo form keeps contact details in your browser.</p>
           <button class="hero-button modal-submit" type="submit">Send</button>
           <p class="form-status" role="status"></p>
         </form>
